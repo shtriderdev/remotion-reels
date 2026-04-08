@@ -1,0 +1,109 @@
+{
+  "concept": "Classic Negroni Build",
+  "projectId": "bar-jones",
+  "compositions": [
+    {
+      "projectId": "bar-jones",
+      "title": "Negroni Build",
+      "platform": "instagram",
+      "segments": [
+        {
+          "id": "hook",
+          "label": "Hook — finished drink reveal",
+          "durationInFrames": 75,
+          "media": { "type": "image", "src": "negroni-finished.jpg", "kenBurns": { "startScale": 1.2, "endScale": 1.0, "startX": 50, "startY": 40, "endX": 50, "endY": 55 } },
+          "overlays": [
+            { "text": "The only Negroni recipe you need", "position": "center", "style": "heading", "startFrame": 5, "durationInFrames": 60, "animation": "fade-in" }
+          ]
+        },
+        {
+          "id": "pour-gin",
+          "label": "Pour gin",
+          "durationInFrames": 90,
+          "media": { "type": "video", "src": "pour-gin.mp4", "speed": 0.8 },
+          "overlays": [
+            { "text": "30ml Gin", "position": "lower-third", "style": "fact", "startFrame": 10, "durationInFrames": 70, "animation": "slide-up" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        },
+        {
+          "id": "pour-campari",
+          "label": "Pour campari",
+          "durationInFrames": 90,
+          "media": { "type": "video", "src": "pour-campari.mp4", "speed": 0.8 },
+          "overlays": [
+            { "text": "30ml Campari", "position": "lower-third", "style": "fact", "startFrame": 10, "durationInFrames": 70, "animation": "slide-up" }
+          ],
+          "transition": { "type": "cut", "durationInFrames": 0 }
+        },
+        {
+          "id": "pour-vermouth",
+          "label": "Pour sweet vermouth",
+          "durationInFrames": 90,
+          "media": { "type": "video", "src": "pour-vermouth.mp4", "speed": 0.8 },
+          "overlays": [
+            { "text": "30ml Sweet Vermouth", "position": "lower-third", "style": "fact", "startFrame": 10, "durationInFrames": 70, "animation": "slide-up" }
+          ],
+          "transition": { "type": "cut", "durationInFrames": 0 }
+        },
+        {
+          "id": "stir",
+          "label": "Stir with ice",
+          "durationInFrames": 120,
+          "media": { "type": "video", "src": "stirring.mp4", "speed": 0.6 },
+          "overlays": [
+            { "text": "Stir 20-25 seconds", "position": "bottom", "style": "body", "startFrame": 15, "durationInFrames": 90, "animation": "fade-in" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        },
+        {
+          "id": "garnish",
+          "label": "Garnish and serve",
+          "durationInFrames": 90,
+          "media": { "type": "video", "src": "garnish-orange.mp4", "speed": 0.7 },
+          "overlays": [
+            { "text": "Orange peel. Express & drop.", "position": "lower-third", "style": "body", "startFrame": 10, "durationInFrames": 70, "animation": "slide-up" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        },
+        {
+          "id": "cta",
+          "label": "CTA — final glamour shot",
+          "durationInFrames": 75,
+          "media": { "type": "image", "src": "negroni-finished.jpg", "kenBurns": { "startScale": 1.0, "endScale": 1.1, "startX": 50, "startY": 50, "endX": 50, "endY": 50 } },
+          "overlays": [
+            { "text": "Save this. Make it tonight.", "position": "bottom", "style": "cta", "startFrame": 10, "durationInFrames": 55, "animation": "pop" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        }
+      ],
+      "audio": [
+        { "type": "music", "src": "lounge-jazz.mp3", "volume": 0.3, "startFrame": 0, "fadeInFrames": 20, "fadeOutFrames": 30 }
+      ]
+    }
+  ],
+  "captions": {
+    "instagram": {
+      "text": "The classic Negroni. Equal parts perfection.\n\n30ml Gin\n30ml Campari\n30ml Sweet Vermouth\nStir with ice. Strain. Orange peel.\n\nNo shortcuts. No substitutions. Just balance.\n\nSave this for your next home bar session.",
+      "hashtags": ["#negroni", "#cocktails", "#bartender", "#barjones", "#drinkstagram", "#cocktailrecipe", "#homebartending"]
+    },
+    "tiktok": {
+      "text": "Equal parts. That's it. That's the recipe. #negroni",
+      "hashtags": ["#negroni", "#cocktail", "#bartender", "#recipe", "#barjones"]
+    },
+    "youtube-shorts": {
+      "text": "The Classic Negroni — equal parts gin, Campari, and sweet vermouth. Stirred, not shaken. The perfect aperitivo.",
+      "hashtags": []
+    },
+    "facebook": {
+      "text": "There's a reason the Negroni has survived over 100 years — it's perfectly balanced.\n\nEqual parts gin, Campari, and sweet vermouth. Stir with ice, strain into a rocks glass, express an orange peel. Done.\n\nWhat's your go-to aperitivo?",
+      "hashtags": ["#negroni", "#cocktails", "#aperitivo"]
+    }
+  },
+  "postingSchedule": [
+    { "platform": "tiktok", "delay": "0h" },
+    { "platform": "instagram", "delay": "2h" },
+    { "platform": "youtube-shorts", "delay": "24h" },
+    { "platform": "facebook", "delay": "24h" }
+  ]
+}

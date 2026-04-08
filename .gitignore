@@ -1,0 +1,9 @@
+node_modules/
+dist/
+output/
+*.mp4
+*.mov
+.DS_Store
+
+# Keep composition JSONs but ignore rendered output
+!compositions/**/*.json

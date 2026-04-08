@@ -1,0 +1,412 @@
+{
+  "concept": "Samelin Goodyear Welt Construction",
+  "projectId": "samelin-edc",
+  "compositions": [
+    {
+      "projectId": "samelin-edc",
+      "title": "Goodyear Welt Construction",
+      "platform": "instagram",
+      "segments": [
+        {
+          "id": "seg-hook",
+          "label": "Hook — dramatic boot close-up",
+          "durationInFrames": 90,
+          "media": {
+            "type": "image",
+            "src": "boot-closeup-sole.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.3, "startX": 40, "startY": 50, "endX": 60, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "200+ steps. One boot.",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 10,
+              "durationInFrames": 70,
+              "animation": "pop"
+            }
+          ]
+        },
+        {
+          "id": "seg-history",
+          "label": "Factory exterior — Est. 1945",
+          "durationInFrames": 120,
+          "media": {
+            "type": "image",
+            "src": "factory-exterior.jpg",
+            "kenBurns": { "startScale": 1.1, "endScale": 1.0, "startX": 55, "startY": 40, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Est. 1945 — Tallinn, Estonia",
+              "position": "lower-third",
+              "style": "fact",
+              "startFrame": 15,
+              "durationInFrames": 90,
+              "animation": "slide-up"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "seg-process",
+          "label": "Stitching process video",
+          "durationInFrames": 180,
+          "media": {
+            "type": "video",
+            "src": "stitching-process.mp4",
+            "speed": 1,
+            "trim": { "startSec": 0, "endSec": 6 }
+          },
+          "overlays": [
+            {
+              "text": "Goodyear Welt Construction",
+              "position": "top",
+              "style": "accent",
+              "startFrame": 20,
+              "durationInFrames": 120,
+              "animation": "fade-in"
+            },
+            {
+              "text": "Stitched. Not glued.",
+              "position": "bottom",
+              "style": "body",
+              "startFrame": 60,
+              "durationInFrames": 100,
+              "animation": "slide-up"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "seg-detail",
+          "label": "Boot detail — leather texture",
+          "durationInFrames": 120,
+          "media": {
+            "type": "image",
+            "src": "leather-detail.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.25, "startX": 45, "startY": 45, "endX": 55, "endY": 55 }
+          },
+          "overlays": [
+            {
+              "text": "Full-grain leather. Built to last decades.",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 10,
+              "durationInFrames": 90,
+              "animation": "fade-in"
+            }
+          ],
+          "transition": { "type": "zoom", "durationInFrames": 12 }
+        },
+        {
+          "id": "seg-cta",
+          "label": "CTA — follow",
+          "durationInFrames": 90,
+          "media": {
+            "type": "image",
+            "src": "boot-hero-shot.jpg",
+            "kenBurns": { "startScale": 1.05, "endScale": 1.0, "startX": 50, "startY": 50, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Follow for more heritage craftsmanship",
+              "position": "center",
+              "style": "cta",
+              "startFrame": 10,
+              "durationInFrames": 70,
+              "animation": "pop"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        }
+      ],
+      "audio": [
+        {
+          "type": "music",
+          "src": "ambient-cinematic.mp3",
+          "volume": 0.25,
+          "startFrame": 0,
+          "fadeInFrames": 30,
+          "fadeOutFrames": 45
+        }
+      ]
+    },
+    {
+      "projectId": "samelin-edc",
+      "title": "Goodyear Welt Construction",
+      "platform": "tiktok",
+      "segments": [
+        {
+          "id": "seg-hook",
+          "label": "Hook — dramatic boot close-up",
+          "durationInFrames": 75,
+          "media": {
+            "type": "image",
+            "src": "boot-closeup-sole.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.3, "startX": 40, "startY": 50, "endX": 60, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Most boots are glued. This one isn't.",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 5,
+              "durationInFrames": 60,
+              "animation": "pop"
+            }
+          ]
+        },
+        {
+          "id": "seg-history",
+          "label": "Factory — origin story",
+          "durationInFrames": 105,
+          "media": {
+            "type": "image",
+            "src": "factory-exterior.jpg",
+            "kenBurns": { "startScale": 1.1, "endScale": 1.0, "startX": 55, "startY": 40, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Samelin — Estonia, since 1945",
+              "position": "lower-third",
+              "style": "fact",
+              "startFrame": 10,
+              "durationInFrames": 80,
+              "animation": "slide-up"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        },
+        {
+          "id": "seg-process",
+          "label": "Stitching — the craft",
+          "durationInFrames": 210,
+          "media": {
+            "type": "video",
+            "src": "stitching-process.mp4",
+            "speed": 0.8,
+            "trim": { "startSec": 0, "endSec": 7 }
+          },
+          "overlays": [
+            {
+              "text": "Goodyear Welt — 200+ steps per pair",
+              "position": "top",
+              "style": "accent",
+              "startFrame": 15,
+              "durationInFrames": 150,
+              "animation": "fade-in"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "seg-detail",
+          "label": "Leather close-up",
+          "durationInFrames": 135,
+          "media": {
+            "type": "image",
+            "src": "leather-detail.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.25, "startX": 45, "startY": 45, "endX": 55, "endY": 55 }
+          },
+          "overlays": [
+            {
+              "text": "Full-grain leather. Decades of wear.",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 10,
+              "durationInFrames": 100,
+              "animation": "fade-in"
+            }
+          ],
+          "transition": { "type": "zoom", "durationInFrames": 10 }
+        },
+        {
+          "id": "seg-cta",
+          "label": "CTA",
+          "durationInFrames": 75,
+          "media": {
+            "type": "image",
+            "src": "boot-hero-shot.jpg",
+            "kenBurns": { "startScale": 1.05, "endScale": 1.0, "startX": 50, "startY": 50, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Follow for more",
+              "position": "center",
+              "style": "cta",
+              "startFrame": 10,
+              "durationInFrames": 55,
+              "animation": "pop"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        }
+      ],
+      "audio": [
+        {
+          "type": "music",
+          "src": "ambient-cinematic.mp3",
+          "volume": 0.25,
+          "startFrame": 0,
+          "fadeInFrames": 30,
+          "fadeOutFrames": 45
+        }
+      ]
+    },
+    {
+      "projectId": "samelin-edc",
+      "title": "Goodyear Welt Construction",
+      "platform": "youtube-shorts",
+      "segments": [
+        {
+          "id": "seg-hook",
+          "label": "Hook",
+          "durationInFrames": 90,
+          "media": {
+            "type": "image",
+            "src": "boot-closeup-sole.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.3, "startX": 40, "startY": 50, "endX": 60, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "This boot takes 200+ steps to make",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 10,
+              "durationInFrames": 70,
+              "animation": "pop"
+            }
+          ]
+        },
+        {
+          "id": "seg-history",
+          "label": "Origin",
+          "durationInFrames": 150,
+          "media": {
+            "type": "image",
+            "src": "factory-exterior.jpg",
+            "kenBurns": { "startScale": 1.1, "endScale": 1.0, "startX": 55, "startY": 40, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Samelin — Tallinn, Estonia — Est. 1945",
+              "position": "lower-third",
+              "style": "fact",
+              "startFrame": 15,
+              "durationInFrames": 110,
+              "animation": "slide-up"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "seg-process",
+          "label": "Stitching process",
+          "durationInFrames": 240,
+          "media": {
+            "type": "video",
+            "src": "stitching-process.mp4",
+            "speed": 0.75,
+            "trim": { "startSec": 0, "endSec": 8 }
+          },
+          "overlays": [
+            {
+              "text": "Goodyear Welt Construction",
+              "position": "top",
+              "style": "accent",
+              "startFrame": 20,
+              "durationInFrames": 100,
+              "animation": "fade-in"
+            },
+            {
+              "text": "The sole is stitched to a welt strip — not glued to the upper",
+              "position": "bottom",
+              "style": "body",
+              "startFrame": 90,
+              "durationInFrames": 120,
+              "animation": "slide-up"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "seg-detail",
+          "label": "Leather detail",
+          "durationInFrames": 180,
+          "media": {
+            "type": "image",
+            "src": "leather-detail.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.2, "startX": 45, "startY": 45, "endX": 55, "endY": 55 }
+          },
+          "overlays": [
+            {
+              "text": "Full-grain leather. Resoleable. Built for decades.",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 15,
+              "durationInFrames": 140,
+              "animation": "fade-in"
+            }
+          ],
+          "transition": { "type": "zoom", "durationInFrames": 12 }
+        },
+        {
+          "id": "seg-cta",
+          "label": "CTA",
+          "durationInFrames": 90,
+          "media": {
+            "type": "image",
+            "src": "boot-hero-shot.jpg",
+            "kenBurns": { "startScale": 1.05, "endScale": 1.0, "startX": 50, "startY": 50, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Subscribe for more heritage craftsmanship",
+              "position": "center",
+              "style": "cta",
+              "startFrame": 10,
+              "durationInFrames": 70,
+              "animation": "pop"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        }
+      ],
+      "audio": [
+        {
+          "type": "music",
+          "src": "ambient-cinematic.mp3",
+          "volume": 0.25,
+          "startFrame": 0,
+          "fadeInFrames": 30,
+          "fadeOutFrames": 45
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "instagram": {
+      "text": "200+ steps to build one pair of boots.\n\nSamelin has been crafting Goodyear welted boots in Tallinn, Estonia since 1945. Every sole is stitched — never glued — to a welt strip that wraps the entire boot.\n\nThe result? Boots that can be resoled and worn for decades.\n\nWould you invest in a pair?",
+      "hashtags": ["#goodyearwelt", "#samelin", "#estoniancraft", "#heritageboots", "#edcgear", "#buyitforlife", "#militaryboots", "#craftsmanship"]
+    },
+    "tiktok": {
+      "text": "200+ steps. One pair of boots. Samelin's been doing this since 1945. Stitched, not glued. Built to outlast you. 🪖",
+      "hashtags": ["#goodyearwelt", "#samelin", "#boots", "#buyitforlife", "#edcgear"]
+    },
+    "youtube-shorts": {
+      "text": "How Samelin builds Goodyear welted boots — 200+ steps per pair, full-grain leather, stitched construction. Made in Estonia since 1945.",
+      "hashtags": ["#goodyearwelt", "#heritagecraft"]
+    },
+    "facebook": {
+      "text": "Most boots today are glued together and fall apart within a year.\n\nSamelin has been making Goodyear welted boots in Tallinn, Estonia since 1945. Every pair goes through 200+ steps — the sole is stitched to a welt strip, not glued to the upper. That means they can be resoled and worn for decades.\n\nReal craftsmanship still exists. You just have to know where to look.",
+      "hashtags": ["#goodyearwelt", "#samelin", "#heritageboots", "#craftsmanship"]
+    }
+  },
+  "postingSchedule": [
+    { "platform": "tiktok", "delay": "0h — post first for organic reach" },
+    { "platform": "instagram", "delay": "2h after TikTok" },
+    { "platform": "youtube-shorts", "delay": "24h after TikTok" },
+    { "platform": "facebook", "delay": "24h after Instagram" }
+  ]
+}

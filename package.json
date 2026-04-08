@@ -1,0 +1,26 @@
+{
+  "name": "remotion-reels",
+  "version": "1.0.0",
+  "description": "Multi-project, multi-platform short-form video generator powered by Remotion",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render",
+    "render": "node scripts/render-all.mjs",
+    "render:project": "node scripts/render-project.mjs",
+    "new-project": "node scripts/new-project.mjs",
+    "list-projects": "node scripts/list-projects.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "remotion": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.0",
+    "typescript": "^5.3.0",
+    "@types/react": "^18.2.0"
+  }
+}

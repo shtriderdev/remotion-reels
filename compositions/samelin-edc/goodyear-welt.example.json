@@ -1,0 +1,285 @@
+{
+  "concept": "Samelin Goodyear Welt Construction",
+  "projectId": "samelin-edc",
+  "compositions": [
+    {
+      "projectId": "samelin-edc",
+      "title": "Goodyear Welt Construction",
+      "platform": "instagram",
+      "segments": [
+        {
+          "id": "hook",
+          "label": "Hook — dramatic close-up",
+          "durationInFrames": 90,
+          "media": {
+            "type": "image",
+            "src": "boot-closeup-sole.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.3, "startX": 40, "startY": 50, "endX": 60, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "200+ steps. One boot.",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 10,
+              "durationInFrames": 70,
+              "animation": "pop"
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "label": "History — factory origins",
+          "durationInFrames": 120,
+          "media": {
+            "type": "image",
+            "src": "factory-exterior.jpg",
+            "kenBurns": { "startScale": 1.2, "endScale": 1.0, "startX": 30, "startY": 40, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Est. 1945 — Tallinn, Estonia",
+              "position": "lower-third",
+              "style": "fact",
+              "startFrame": 15,
+              "durationInFrames": 90,
+              "animation": "slide-up"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "process",
+          "label": "Process — stitching footage",
+          "durationInFrames": 180,
+          "media": {
+            "type": "video",
+            "src": "stitching-process.mp4",
+            "speed": 0.8,
+            "trim": { "startSec": 2, "endSec": 10 }
+          },
+          "overlays": [
+            {
+              "text": "Goodyear Welt Construction",
+              "position": "top",
+              "style": "accent",
+              "startFrame": 20,
+              "durationInFrames": 80,
+              "animation": "fade-in"
+            },
+            {
+              "text": "Hand-stitched. Resoleable. Built to last decades.",
+              "position": "bottom",
+              "style": "body",
+              "startFrame": 60,
+              "durationInFrames": 100,
+              "animation": "slide-up"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "detail",
+          "label": "Detail — sole close-up",
+          "durationInFrames": 120,
+          "media": {
+            "type": "image",
+            "src": "sole-detail.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.25, "startX": 50, "startY": 60, "endX": 50, "endY": 40 }
+          },
+          "overlays": [
+            {
+              "text": "Built for soldiers. Worn by those who demand more.",
+              "position": "center",
+              "style": "heading",
+              "startFrame": 15,
+              "durationInFrames": 90,
+              "animation": "fade-in"
+            }
+          ],
+          "transition": { "type": "zoom", "durationInFrames": 12 }
+        },
+        {
+          "id": "cta",
+          "label": "CTA",
+          "durationInFrames": 90,
+          "media": {
+            "type": "image",
+            "src": "boot-full-shot.jpg",
+            "kenBurns": { "startScale": 1.1, "endScale": 1.0, "startX": 50, "startY": 50, "endX": 50, "endY": 50 }
+          },
+          "overlays": [
+            {
+              "text": "Follow for more heritage craftsmanship",
+              "position": "bottom",
+              "style": "cta",
+              "startFrame": 10,
+              "durationInFrames": 70,
+              "animation": "pop"
+            }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        }
+      ],
+      "audio": [
+        {
+          "type": "music",
+          "src": "ambient-cinematic.mp3",
+          "volume": 0.25,
+          "startFrame": 0,
+          "fadeInFrames": 30,
+          "fadeOutFrames": 45
+        }
+      ]
+    },
+    {
+      "projectId": "samelin-edc",
+      "title": "Goodyear Welt Construction",
+      "platform": "tiktok",
+      "segments": [
+        {
+          "id": "hook",
+          "label": "Hook",
+          "durationInFrames": 90,
+          "media": {
+            "type": "image",
+            "src": "boot-closeup-sole.jpg",
+            "kenBurns": { "startScale": 1.0, "endScale": 1.3, "startX": 40, "startY": 50, "endX": 60, "endY": 50 }
+          },
+          "overlays": [
+            { "text": "Most boots are glued. This one isn't.", "position": "center", "style": "heading", "startFrame": 5, "durationInFrames": 75, "animation": "pop" }
+          ]
+        },
+        {
+          "id": "history",
+          "label": "History",
+          "durationInFrames": 150,
+          "media": { "type": "image", "src": "factory-exterior.jpg", "kenBurns": { "startScale": 1.2, "endScale": 1.0, "startX": 30, "startY": 40, "endX": 50, "endY": 50 } },
+          "overlays": [
+            { "text": "Samelin — Estonia, 1945", "position": "lower-third", "style": "fact", "startFrame": 15, "durationInFrames": 100, "animation": "slide-up" },
+            { "text": "Originally built for military use", "position": "bottom", "style": "body", "startFrame": 70, "durationInFrames": 70, "animation": "fade-in" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "process",
+          "label": "Stitching process",
+          "durationInFrames": 240,
+          "media": { "type": "video", "src": "stitching-process.mp4", "speed": 0.7, "trim": { "startSec": 0, "endSec": 12 } },
+          "overlays": [
+            { "text": "Goodyear Welt — 200+ hand-stitched steps", "position": "top", "style": "accent", "startFrame": 20, "durationInFrames": 100, "animation": "fade-in" },
+            { "text": "The sole is stitched, not glued. That means it can be resoled — not thrown away.", "position": "bottom", "style": "body", "startFrame": 80, "durationInFrames": 140, "animation": "slide-up" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "detail",
+          "label": "Detail shot",
+          "durationInFrames": 150,
+          "media": { "type": "image", "src": "sole-detail.jpg", "kenBurns": { "startScale": 1.0, "endScale": 1.25, "startX": 50, "startY": 60, "endX": 50, "endY": 40 } },
+          "overlays": [
+            { "text": "Decades of wear. One pair of boots.", "position": "center", "style": "heading", "startFrame": 15, "durationInFrames": 110, "animation": "fade-in" }
+          ],
+          "transition": { "type": "zoom", "durationInFrames": 12 }
+        },
+        {
+          "id": "cta",
+          "label": "CTA",
+          "durationInFrames": 90,
+          "media": { "type": "image", "src": "boot-full-shot.jpg", "kenBurns": { "startScale": 1.1, "endScale": 1.0, "startX": 50, "startY": 50, "endX": 50, "endY": 50 } },
+          "overlays": [
+            { "text": "Follow for heritage craftsmanship", "position": "bottom", "style": "cta", "startFrame": 10, "durationInFrames": 70, "animation": "pop" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        }
+      ],
+      "audio": [
+        { "type": "music", "src": "ambient-cinematic.mp3", "volume": 0.25, "startFrame": 0, "fadeInFrames": 30, "fadeOutFrames": 45 }
+      ]
+    },
+    {
+      "projectId": "samelin-edc",
+      "title": "Goodyear Welt Construction",
+      "platform": "youtube-shorts",
+      "segments": [
+        {
+          "id": "hook",
+          "label": "Hook",
+          "durationInFrames": 90,
+          "media": { "type": "image", "src": "boot-closeup-sole.jpg", "kenBurns": { "startScale": 1.0, "endScale": 1.3, "startX": 40, "startY": 50, "endX": 60, "endY": 50 } },
+          "overlays": [
+            { "text": "This boot takes 200+ steps to build", "position": "center", "style": "heading", "startFrame": 10, "durationInFrames": 70, "animation": "pop" }
+          ]
+        },
+        {
+          "id": "history",
+          "label": "Factory origins",
+          "durationInFrames": 150,
+          "media": { "type": "image", "src": "factory-exterior.jpg", "kenBurns": { "startScale": 1.2, "endScale": 1.0, "startX": 30, "startY": 40, "endX": 50, "endY": 50 } },
+          "overlays": [
+            { "text": "Samelin — Tallinn, Estonia — Since 1945", "position": "lower-third", "style": "fact", "startFrame": 15, "durationInFrames": 120, "animation": "slide-up" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "process",
+          "label": "Construction process",
+          "durationInFrames": 300,
+          "media": { "type": "video", "src": "stitching-process.mp4", "speed": 0.75, "trim": { "startSec": 0, "endSec": 14 } },
+          "overlays": [
+            { "text": "Goodyear Welt Construction", "position": "top", "style": "accent", "startFrame": 20, "durationInFrames": 120, "animation": "fade-in" },
+            { "text": "Stitched — not glued. Resoleable for decades.", "position": "bottom", "style": "body", "startFrame": 100, "durationInFrames": 160, "animation": "slide-up" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 10 }
+        },
+        {
+          "id": "detail",
+          "label": "Close-up detail",
+          "durationInFrames": 180,
+          "media": { "type": "image", "src": "sole-detail.jpg", "kenBurns": { "startScale": 1.0, "endScale": 1.25, "startX": 50, "startY": 60, "endX": 50, "endY": 40 } },
+          "overlays": [
+            { "text": "Built for soldiers. Made for life.", "position": "center", "style": "heading", "startFrame": 15, "durationInFrames": 140, "animation": "fade-in" }
+          ],
+          "transition": { "type": "zoom", "durationInFrames": 12 }
+        },
+        {
+          "id": "cta",
+          "label": "CTA",
+          "durationInFrames": 90,
+          "media": { "type": "image", "src": "boot-full-shot.jpg", "kenBurns": { "startScale": 1.1, "endScale": 1.0, "startX": 50, "startY": 50, "endX": 50, "endY": 50 } },
+          "overlays": [
+            { "text": "Subscribe for heritage craftsmanship", "position": "bottom", "style": "cta", "startFrame": 10, "durationInFrames": 70, "animation": "pop" }
+          ],
+          "transition": { "type": "fade", "durationInFrames": 8 }
+        }
+      ],
+      "audio": [
+        { "type": "music", "src": "ambient-cinematic.mp3", "volume": 0.25, "startFrame": 0, "fadeInFrames": 30, "fadeOutFrames": 45 }
+      ]
+    }
+  ],
+  "captions": {
+    "instagram": {
+      "text": "200+ steps. One pair of boots.\n\nSamelin has been building Goodyear welted boots in Tallinn, Estonia since 1945 — originally for military use.\n\nThe sole is stitched, not glued. That means decades of wear and full resoleability.\n\nThis is how boots should be made.\n\nSave this for when you're ready to invest in real footwear.",
+      "hashtags": ["#goodyearwelt", "#samelin", "#heritageboots", "#madeinestonia", "#buyitforlife", "#edcgear", "#tacticalheritage"]
+    },
+    "tiktok": {
+      "text": "Most boots are glued together. This Estonian factory has been stitching them by hand since 1945. 200+ steps per pair.",
+      "hashtags": ["#goodyearwelt", "#samelin", "#boots", "#buyitforlife", "#heritage"]
+    },
+    "youtube-shorts": {
+      "text": "Samelin has been building Goodyear welted boots in Estonia since 1945. Over 200 hand-stitched steps per pair — resoleable, not disposable. This is how real boots are made.",
+      "hashtags": ["#goodyearwelt", "#boots", "#craftsmanship"]
+    },
+    "facebook": {
+      "text": "Ever wondered what goes into a truly well-made boot?\n\nSamelin, an Estonian manufacturer founded in 1945, uses Goodyear welt construction — over 200 steps, hand-stitched soles, built to be resoled and worn for decades.\n\nIn a world of disposable fashion, this is the opposite.",
+      "hashtags": ["#goodyearwelt", "#samelin", "#heritagecraftsmanship"]
+    }
+  },
+  "postingSchedule": [
+    { "platform": "tiktok", "delay": "0h — post first for max organic reach" },
+    { "platform": "instagram", "delay": "2h later" },
+    { "platform": "youtube-shorts", "delay": "Next day morning" },
+    { "platform": "facebook", "delay": "Next day afternoon" }
+  ]
+}
